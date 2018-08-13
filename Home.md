@@ -52,4 +52,6 @@ En una red, las lineas de comunicacion enlazan los nodos creando un patron geome
 La compone:
 <br>Hosts: Maquinas que se interconectan<br>
 Sub RED de comunicacion: Interconecta los host, su mision es transportar mensajes entre ellos<br>
-TOPOLOGIA BASICA
+<br>
+## TOPOLOGIAS BASICAS
+![](https://github.com/Cl0udX/Redes/blob/master/Opera%20Instant%C3%A1nea_2018-08-13_093058_plugsupport.weebly.com.png)
