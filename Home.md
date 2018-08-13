@@ -53,5 +53,12 @@ La compone:
 <br>Hosts: Maquinas que se interconectan<br>
 Sub RED de comunicacion: Interconecta los host, su mision es transportar mensajes entre ellos<br>
 <br>
-## TOPOLOGIAS BASICAS
-![](https://github.com/Cl0udX/Redes/blob/master/Opera%20Instant%C3%A1nea_2018-08-13_093058_plugsupport.weebly.com.png)
+
+## Topologias Basicas
+
+![](https://github.com/Cl0udX/Redes/blob/master/Opera%20Instant%C3%A1nea_2018-08-13_093058_plugsupport.weebly.com.png?raw=true)<br>
+BUS:<br>
+Una red en bus es aquella topología que se caracteriza por tener un único canal de comunicaciones (Se puede ver en la imagen) al cual se conectan los diferentes dispositivos. De esta forma todos los dispositivos comparten el mismo canal para comunicarse entre sí.<br>
+En esta topologia si hay un error es muy dificil poder encontrarlo.<br>
+ESTRELLA:<br>
+Es una red de computadoras donde los nodos están conectados directamente a un punto central (conmutador, repetidor o concentrador). Los dispositivos no están directamente conectados entre sí, además de que no se permite tanto tráfico de información. Una red en estrella activa tiene un nodo central “activo” que normalmente tiene los medios para prevenir problemas relacionados con el eco, dando como ventaja que si algun nodo falla, la red no sufrira de ninguna anomalia 
