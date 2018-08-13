@@ -18,10 +18,10 @@ Es un sistema de comunicacion que permite el intercambio de infromación entre u
 ### Elementos de una red
 ***
 
-se distingen en dos lineas:
-Estan lo logico y lo fisico.
+Se distingen en dos lineas, esta lo logico y lo fisico:<br>
+
 1. En lo logico, se encuentran los softares basicos de comunicacion, el control y la administracion de la red
-2. En lo fisico, estan los nodos que son todas las maquinas que se pueden conectar a una red. Y estan los enlaces que conectan esos computadoes (cables
+2. En lo fisico, estan los nodos que son todas las maquinas que se pueden conectar a una red. Y estan los enlaces que conectan esos computadoes (cables)
 
 Caracteristicas de la red:
 * Servidores
@@ -34,3 +34,13 @@ Las redes sirven para la optencion oportuna de los datos e informacion.
 
 ### Clasificacion e las redes
 ***
+![](http://1.bp.blogspot.com/-RyELOeP3tMY/UmK24i_N0BI/AAAAAAAAABo/44UBcS1vT8c/s1600/SMR_RL01_R11_LAN_MAN_WAN.jpg)
+![](https://raw.githubusercontent.com/urcuqui/WhiteHat/master/My%20courses/Networks/man.gif)
+<br> Son clasificadas por la distancia entre los nodos.
+* LAN: Local Area Network
+* WAN: Wide Area Network
+* MAN: Metropolitan Area Network<br>
+Aunque se puede ver en las dos imágenes anteriores que existen además otras redes, en esta Wiki solo vamos a tomar estas 3 como las mas significativas, ya que son las que mas distancia pueden abarcar.<br>
+1. LAN: son relativamente de buena calidad y son veloces
+2. WAN: Los enlaces suelen ser proporcionados por un portador comun, son relativamente lentas y tienen errores
+3. MAN: En tamaño esta en medio de la LAN y la WAN, entre 5 y 50 KM de diametro. Usan friba optica entre los enlaces que los conforman y usan tecnologias que permiten altas velocidades de intercambio de informacion como; Gigabyte, ATM, FDDI, Ethernet.
