@@ -43,4 +43,13 @@ Las redes sirven para la optencion oportuna de los datos e informacion.
 Aunque se puede ver en las dos imágenes anteriores que existen además otras redes, en esta Wiki solo vamos a tomar estas 3 como las mas significativas, ya que son las que mas distancia pueden abarcar.<br>
 1. LAN: son relativamente de buena calidad y son veloces
 2. WAN: Los enlaces suelen ser proporcionados por un portador comun, son relativamente lentas y tienen errores
-3. MAN: En tamaño esta en medio de la LAN y la WAN, entre 5 y 50 KM de diametro. Usan friba optica entre los enlaces que los conforman y usan tecnologias que permiten altas velocidades de intercambio de informacion como; Gigabyte, ATM, FDDI, Ethernet.
+3. MAN: En tamaño esta en medio de la LAN y la WAN, entre 5 y 50 KM de diametro. Usan friba optica entre los enlaces que los conforman y usan tecnologias que permiten altas velocidades de intercambio de informacion como; Gigabyte, ATM, FDDI, Ethernet.<br>
+### Estructura de una RED
+***
+<br>
+En una red, las lineas de comunicacion enlazan los nodos creando un patron geometrico denominado TOPOLOGIA (Forma de configurar la RED) se refiere a la composicion o diseño de los equipos, cables y otros componente<br>
+<br>
+La compone:
+<br>Hosts: Maquinas que se interconectan<br>
+Sub RED de comunicacion: Interconecta los host, su mision es transportar mensajes entre ellos<br>
+TOPOLOGIA BASICA
