@@ -1,48 +1,56 @@
-En que consiste la arquitectura  de cliente servidor
-¿Que es?------------
+### En que consiste la arquitectura  de cliente servidor<br>
+***
+
+## ¿Que es?<br>
 Cliente servidor es una Arquitectura que nace en los años 90 como un requerimiento de competitividad en el desarrollo de los sistemas de información<br>
 
 Cliente/Servidor divide:<br>
-cliente: generalmente una PC con una interfaz
-Un servidor: es en donde se encuentra la base de datos y/o las aplicaciones
-El cliente y el servidor se conectan a través de una red (canal de comunicaciones) lo cual hace que la comunicación de los equipos a través de esta debe garantizarse
+* cliente: generalmente una PC con una interfaz
+* Un servidor: es en donde se encuentra la base de datos y/o las aplicaciones
+El cliente y el servidor se conectan a través de una red (canal de comunicaciones) lo cual hace que la comunicación de los equipos a través de esta debe garantiza<br>
 
 Se puede hacer la analogía de una lampara y la red de energía, donde la lampara hace de cliente y la red de energía hace de servidor<br>
 
 Un sistema cliente/servidor suele ejecutarse en al menos dos equipos distintos, uno que hace de cliente y otro que funciona como servidor, donde generalmente el equipo que opera como servidor es visto como una maquina mas “poderosa”, es decir, con mayores recursos de hardware para poder atenderlas solicitudes de los clientes y estos se ven como equipos “livianos” que solo necesitan hacer solicitudes. <br>
 Ellos Corren en hardware y software adecuados a sus funciones. No obstante, debe tenerse en cuenta que esta arquitectura es un concepto de software.<br>
-Proceso cliente<br>-------------------
-El proceso cliente interactua con el usuariom actuando como front-end, y se encarga de enviar un mensaje al servidor solicitándole que realice una tarea. <br>
-Sus responsabilidades incluyen:
-Manejo de la interfaz de usuario
-Validación de los datos
-Despacho de solicitudes a los servidores
-Interfaz entre el usuario y la aplicación
-Manejo de recursos locales en la estación de usuario
+### Proceso cliente<br>
+***
+
+El proceso cliente interactua con el usuariom actuando como front-end, y se encarga de enviar un mensaje al servidor solicitándole que realice una tarea. <br><br>
+Sus responsabilidades incluyen:<br>
+* Manejo de la interfaz de usuario
+* Validación de los datos
+* Despacho de solicitudes a los servidores
+* Interfaz entre el usuario y la aplicación
+* Manejo de recursos locales en la estación de usuario
 Ademas es un proceso activo porque es el encargado de iniciar la ejecucucion de todo el proceso de prestación del servicio; se ejecuta cuando el usuario requiere solicitar que se ejecute un porceso, razón por la cual tiene todas las características necesarias para establecer una interfaz con el usuario. <br>
 
-Proceso servidor<br>-------------
-Cualquier nodo que tenga uno o mas recuersos que puedan ser compartidos o que realicen un proceso especifico con datos enviados por el cliente, Generalmente se ejecuta en bakGround (sin necesidad de establecer una intefaz directa con el usuario) <br>
+## Proceso servidor<br>
+***
 
-Responsabilidades:
-Recepcion de solicitudes
-Ejecucion de solicitudes
-Despacho de solicitudes 
-Manejo de la lógica de negoco común
-back-end para tareas que resultan comunes para aplicaciones similares 
-Tipos de arquitecturas cliente/servidor<br>----------
-Aquitectura de dos niveles<br>
+Cualquier nodo que tenga uno o mas recuersos que puedan ser compartidos o que realicen un proceso especifico con datos enviados por el cliente, Generalmente se ejecuta en bakGround (sin necesidad de establecer una intefaz directa con el usuario) <br>
+<br>
+Responsabilidades:<br>
+* Recepcion de solicitudes
+* Ejecucion de solicitudes
+* Despacho de solicitudes 
+* Manejo de la lógica de negocio común
+* back-end para tareas que resultan comunes para aplicaciones similares 
+## Tipos de arquitecturas cliente/servidor<br>
+***
+
+# Aquitectura de dos niveles<br>
 Es aquella arquitectura en la cual el proceso cliente se comunica  directamente con el proceso servidor y consta de dos computadores: un cliente y un servidor <br>
 ![](https://img-17.ccm2.net/wVmG6UkxgLC05NB5PHyFf3kHZ28=/9aae3b19862c41ddb63c96e94e46fc3a/ccm-encyclopedia/cs-images-2-tier.gif)<br>
 Los tres computadores básicos de una aplicaciones: Presentacion, Procedimiento y Datos. Generalmente se dividen entre dos entidades software o niveles:<br>
-Codigo Cliente de la Aplicación
-Servidor de Base de Datos
-La presentación es manipulada exlucsivamente por el cliente, el procedimiento se divide entre cliente servidor y los datos se almecenan y acceden atraves del servidor.
-Arquitectura de tres niveles
-Esta arquitectura introduce un agente entre el cliente y servidor y se divide en tres capas las cuales se encuentran lógicamente separadas en entidades distintas.
-La capa de Presentacion
-La capa de Funcionalidad
-La capa de lógica de los datos
+* Codigo Cliente de la Aplicación
+* Servidor de Base de Datos
+La presentación es manipulada exlucsivamente por el cliente, el procedimiento se divide entre cliente servidor y los datos se almecenan y acceden atraves del servidor.<br><br>
+# Arquitectura de tres niveles <br>
+Esta arquitectura introduce un agente entre el cliente y servidor y se divide en tres capas las cuales se encuentran lógicamente separadas en entidades distintas.<br>
+* La capa de Presentacion
+* La capa de Funcionalidad
+* La capa de lógica de los datos
 ![](https://img-17.ccm2.net/1NlxP-sRCWV1jOXtG8xvg_sOv6Q=/2c874a5c0b8a42a49b41fd6e5b385c33/ccm-encyclopedia/cs-images-3-tier.gif) <br>
 El agente funciona como monitor de tansacciones limitando el numero de solicitudes sumultaneas a un servidor,traslada silicitudes a los servidores, recolecta resultados y retrona la respuesta al cliente. <br>
 Ventajas: <br>
