@@ -52,33 +52,35 @@ Esta arquitectura introduce un agente entre el cliente y servidor y se divide en
 * La capa de Funcionalidad
 * La capa de lógica de los datos
 ![](https://img-17.ccm2.net/1NlxP-sRCWV1jOXtG8xvg_sOv6Q=/2c874a5c0b8a42a49b41fd6e5b385c33/ccm-encyclopedia/cs-images-3-tier.gif) <br>
-El agente funciona como monitor de tansacciones limitando el numero de solicitudes sumultaneas a un servidor,traslada silicitudes a los servidores, recolecta resultados y retrona la respuesta al cliente. <br>
-Ventajas: <br>
+El agente funciona como monitor de tansacciones limitando el numero de solicitudes sumultaneas a un servidor,traslada silicitudes a los servidores, recolecta resultados y retrona la respuesta al cliente. <br><br>
+ Ventajas: <br><br>
 El cliente no requiere entenderel  idioma del servidor.
-Los cambios en la estructura del back-end de datos NO afectan la presentación de los clientes<br>
-Arquitectura en N-niveles<br>
+Los cambios en la estructura del back-end de datos NO afectan la presentación de los clientes<br><br>
+# Arquitectura en N-niveles<br>
 En la arquitectura de n niveles, la inteccion ya no se da entre un único cliente y un único servidor; en este caso , los servidores, los cuales pueden ser contactados directamente por el cliente o ateaves de otro servidor que funciona como intermediario y que al momento de solicitar el servicio se convierte en cliente del segundo servidor <br>
-¿Que es un puerto?
+## ¿Que es un puerto?
+***
+
 Un puerto es un numero , entre 0 y 65.536, que permite identificar a un proceso en un computador. Por ejemplo, el proceso encargador de atender las solicitudes ftp utiliza el puerto 21, mientras que el preceso de telnet utiliza el puerto 23, y ambos pueden estar habilitados de forma simultanea en un mismo computador.
 Se puede pensar en los puertos como en un enchufe para el cual se conectan con los procesos correspondientes, para empezar la trasmisión de datos.<br>
 ![](https://github.com/Cl0udX/Redes/blob/master/WhatsApp%20Image%202018-08-23%20at%203.13.48%20PM.jpeg?raw=true)<br>
-Existen 2 esquemas de asignación de puertos
-Asignación universal
-Donde se maneja un rango de números fijos asociados a los procesos más utilizados y se recomiendo no utilizarlos para ejecución de aplicaciones o procesos diferentes alas que tiene asignados Por ejemplo: TCP/IP reserva los primeros 1024 puertos para sus protocolos especificos.
+Existen 2 esquemas de asignación de puertos<br>
+# Asignación universal<br>
+Donde se maneja un rango de números fijos asociados a los procesos más utilizados y se recomiendo no utilizarlos para ejecución de aplicaciones o procesos diferentes alas que tiene asignados Por ejemplo: TCP/IP reserva los primeros 1024 puertos para sus protocolos especificos.<br><br>
 
-Asignación dinámica
-Donde el emisor solicita al receptor que le asigne un número de puerto por medio del cual se pueda establecer la comunicación deseada y se utiliza una autoridad central (en el sistema operativo servidor) que se encarga de asignar puertos a los procesos, verificando previamente que dichos puertos no estén siendo ocupado por otros procesos
+# Asignación dinámica<br>
+Donde el emisor solicita al receptor que le asigne un número de puerto por medio del cual se pueda establecer la comunicación deseada y se utiliza una autoridad central (en el sistema operativo servidor) que se encarga de asignar puertos a los procesos, verificando previamente que dichos puertos no estén siendo ocupado por otros procesos<br><br>
 
-¿Que es un socket?
+## ¿Que es un socket?<br>
 ![](http://vteforte.tripod.com/Image11.gif)<br>
-Un socket es un  “conector de red”. Es el extremo de un enlace de comunicación de dos-vias entre dos programas que se ejecutan en la red. Se asocia con un numero de puerto, para que el protocolo de transporte(TCP o UDP) pueda identificar la aplicación a la cual se están enviando los datos.
-Retomando la analogía de la red eléctrica en una casa, un socket es similar a un conector eléctrico. Hay distintos conectores en la red eléctrica que tienen una forma estándar de entregar la energía; cualquier elemento que cumpla con esa forma estándar, puede  enchufarse al conector y enviar o recibir  información.
-Una aplicación crea un socket al especificar tres elementos:
-La dirección IP del equipo
-El puerto que la aplicación este utilizando
-El tipo de servicio (TCP ó UDP) utilizado por la aplicación
-Despues de esto la aplicación puede utilizar el sockt para enviar datos a aplicaciones remotas utilizando un esquema orientada a conexión, para enviar datos de forma confiables.
-En el lado del servidor: El servidro se ejecuta en un computador especifico y tiene un socket enlazado a un puerto. El servidor solo espera, escuchado el socket, hasta que el cliente realice una solicitud de conexión.
-En el lado del cliente: El cliente conoce el nombre de host de la maquina en la cual se esta ejecutando el servidor, y el numero de puerto en el cual se encuentra conectado el servidor. Para realizar la solicitud de conexión, el cliente trata de “ reunirse” con el servidor utilizando el nombre del computador donde esté se está ejecutando y el numero de puerto.
+Un socket es un  “conector de red”. Es el extremo de un enlace de comunicación de dos-vias entre dos programas que se ejecutan en la red. Se asocia con un numero de puerto, para que el protocolo de transporte(TCP o UDP) pueda identificar la aplicación a la cual se están enviando los datos.<br>
+Retomando la analogía de la red eléctrica en una casa, un socket es similar a un conector eléctrico. Hay distintos conectores en la red eléctrica que tienen una forma estándar de entregar la energía; cualquier elemento que cumpla con esa forma estándar, puede  enchufarse al conector y enviar o recibir  información.<br><br>
+Una aplicación crea un socket al especificar tres elementos:<br>
+* La dirección IP del equipo
+* El puerto que la aplicación este utilizando
+* El tipo de servicio (TCP ó UDP) utilizado por la aplicación
+Despues de esto la aplicación puede utilizar el sockt para enviar datos a aplicaciones remotas utilizando un esquema orientada a conexión, para enviar datos de forma confiables.<br>
+En el lado del servidor: El servidro se ejecuta en un computador especifico y tiene un socket enlazado a un puerto. El servidor solo espera, escuchado el socket, hasta que el cliente realice una solicitud de conexión.<br>
+En el lado del cliente: El cliente conoce el nombre de host de la maquina en la cual se esta ejecutando el servidor, y el numero de puerto en el cual se encuentra conectado el servidor. Para realizar la solicitud de conexión, el cliente trata de “ reunirse” con el servidor utilizando el nombre del computador donde esté se está ejecutando y el numero de puerto.<br>
 
 
