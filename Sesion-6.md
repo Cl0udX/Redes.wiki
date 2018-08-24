@@ -1,4 +1,4 @@
-## En que consiste la arquitectura  de cliente servidor<br>
+# En que consiste la arquitectura  de cliente servidor<br>
 ***
 
 ### ¿Que es?<br>
@@ -13,7 +13,7 @@ Se puede hacer la analogía de una lampara y la red de energía, donde la lampar
 
 Un sistema cliente/servidor suele ejecutarse en al menos dos equipos distintos, uno que hace de cliente y otro que funciona como servidor, donde generalmente el equipo que opera como servidor es visto como una maquina mas “poderosa”, es decir, con mayores recursos de hardware para poder atenderlas solicitudes de los clientes y estos se ven como equipos “livianos” que solo necesitan hacer solicitudes. <br>
 Ellos Corren en hardware y software adecuados a sus funciones. No obstante, debe tenerse en cuenta que esta arquitectura es un concepto de software.<br>
-## Proceso cliente<br>
+# Proceso cliente<br>
 ***
 
 El proceso cliente interactua con el usuariom actuando como front-end, y se encarga de enviar un mensaje al servidor solicitándole que realice una tarea. <br><br>
@@ -39,14 +39,14 @@ Responsabilidades:<br>
 ### Tipos de arquitecturas cliente/servidor<br>
 ***
 
-# Aquitectura de dos niveles<br>
+## Aquitectura de dos niveles<br>
 Es aquella arquitectura en la cual el proceso cliente se comunica  directamente con el proceso servidor y consta de dos computadores: un cliente y un servidor <br>
 ![](https://img-17.ccm2.net/wVmG6UkxgLC05NB5PHyFf3kHZ28=/9aae3b19862c41ddb63c96e94e46fc3a/ccm-encyclopedia/cs-images-2-tier.gif)<br>
 Los tres computadores básicos de una aplicaciones: Presentacion, Procedimiento y Datos. Generalmente se dividen entre dos entidades software o niveles:<br>
 * Codigo Cliente de la Aplicación
 * Servidor de Base de Datos
 La presentación es manipulada exlucsivamente por el cliente, el procedimiento se divide entre cliente servidor y los datos se almecenan y acceden atraves del servidor.<br><br>
-# Arquitectura de tres niveles <br>
+## Arquitectura de tres niveles <br>
 Esta arquitectura introduce un agente entre el cliente y servidor y se divide en tres capas las cuales se encuentran lógicamente separadas en entidades distintas.<br>
 * La capa de Presentacion
 * La capa de Funcionalidad
@@ -56,7 +56,7 @@ El agente funciona como monitor de tansacciones limitando el numero de solicitud
  Ventajas: <br><br>
 El cliente no requiere entenderel  idioma del servidor.
 Los cambios en la estructura del back-end de datos NO afectan la presentación de los clientes<br><br>
-# Arquitectura en N-niveles<br>
+## Arquitectura en N-niveles<br>
 En la arquitectura de n niveles, la inteccion ya no se da entre un único cliente y un único servidor; en este caso , los servidores, los cuales pueden ser contactados directamente por el cliente o ateaves de otro servidor que funciona como intermediario y que al momento de solicitar el servicio se convierte en cliente del segundo servidor <br>
 ### ¿Que es un puerto?
 ***
@@ -65,10 +65,10 @@ Un puerto es un numero , entre 0 y 65.536, que permite identificar a un proceso 
 Se puede pensar en los puertos como en un enchufe para el cual se conectan con los procesos correspondientes, para empezar la trasmisión de datos.<br>
 ![](https://github.com/Cl0udX/Redes/blob/master/WhatsApp%20Image%202018-08-23%20at%203.13.48%20PM.jpeg?raw=true)<br>
 Existen 2 esquemas de asignación de puertos<br>
-# Asignación universal<br>
+## Asignación universal<br>
 Donde se maneja un rango de números fijos asociados a los procesos más utilizados y se recomiendo no utilizarlos para ejecución de aplicaciones o procesos diferentes alas que tiene asignados Por ejemplo: TCP/IP reserva los primeros 1024 puertos para sus protocolos especificos.<br><br>
 
-# Asignación dinámica<br>
+## Asignación dinámica<br>
 Donde el emisor solicita al receptor que le asigne un número de puerto por medio del cual se pueda establecer la comunicación deseada y se utiliza una autoridad central (en el sistema operativo servidor) que se encarga de asignar puertos a los procesos, verificando previamente que dichos puertos no estén siendo ocupado por otros procesos<br><br>
 
 ### ¿Que es un socket?<br>
